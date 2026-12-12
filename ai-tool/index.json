@@ -1,0 +1,310 @@
+[
+ {
+  "service": "royal-ruby-x402",
+  "slug": "law-lookup",
+  "variant": "1x1",
+  "file": "ai-tool/royal-ruby-x402-law-lookup-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-law-lookup-1x1.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "law-lookup",
+  "variant": "16x9",
+  "file": "ai-tool/royal-ruby-x402-law-lookup-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-law-lookup-16x9.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "x402-audit",
+  "variant": "1x1",
+  "file": "ai-tool/royal-ruby-x402-x402-audit-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-x402-audit-1x1.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "x402-audit",
+  "variant": "16x9",
+  "file": "ai-tool/royal-ruby-x402-x402-audit-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-x402-audit-16x9.png"
+ },
+ {
+  "service": "contract-eye-x402",
+  "slug": "analyze-contract",
+  "variant": "1x1",
+  "file": "ai-tool/contract-eye-x402-analyze-contract-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/contract-eye-x402-analyze-contract-1x1.png"
+ },
+ {
+  "service": "contract-eye-x402",
+  "slug": "analyze-contract",
+  "variant": "16x9",
+  "file": "ai-tool/contract-eye-x402-analyze-contract-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/contract-eye-x402-analyze-contract-16x9.png"
+ },
+ {
+  "service": "dispute-forge-x402",
+  "slug": "dispute-pack",
+  "variant": "1x1",
+  "file": "ai-tool/dispute-forge-x402-dispute-pack-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/dispute-forge-x402-dispute-pack-1x1.png"
+ },
+ {
+  "service": "dispute-forge-x402",
+  "slug": "dispute-pack",
+  "variant": "16x9",
+  "file": "ai-tool/dispute-forge-x402-dispute-pack-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/dispute-forge-x402-dispute-pack-16x9.png"
+ },
+ {
+  "service": "shipgate402",
+  "slug": "ship-check",
+  "variant": "1x1",
+  "file": "ai-tool/shipgate402-ship-check-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/shipgate402-ship-check-1x1.png"
+ },
+ {
+  "service": "shipgate402",
+  "slug": "ship-check",
+  "variant": "16x9",
+  "file": "ai-tool/shipgate402-ship-check-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/shipgate402-ship-check-16x9.png"
+ },
+ {
+  "service": "shipgate402",
+  "slug": "ship-check-batch",
+  "variant": "1x1",
+  "file": "ai-tool/shipgate402-ship-check-batch-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/shipgate402-ship-check-batch-1x1.png"
+ },
+ {
+  "service": "shipgate402",
+  "slug": "ship-check-batch",
+  "variant": "16x9",
+  "file": "ai-tool/shipgate402-ship-check-batch-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/shipgate402-ship-check-batch-16x9.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "summarize",
+  "variant": "1x1",
+  "file": "ai-tool/briefsnap-x402-summarize-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-summarize-1x1.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "summarize",
+  "variant": "16x9",
+  "file": "ai-tool/briefsnap-x402-summarize-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-summarize-16x9.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "extract-actions",
+  "variant": "1x1",
+  "file": "ai-tool/briefsnap-x402-extract-actions-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-extract-actions-1x1.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "extract-actions",
+  "variant": "16x9",
+  "file": "ai-tool/briefsnap-x402-extract-actions-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-extract-actions-16x9.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "eli5",
+  "variant": "1x1",
+  "file": "ai-tool/briefsnap-x402-eli5-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-eli5-1x1.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "eli5",
+  "variant": "16x9",
+  "file": "ai-tool/briefsnap-x402-eli5-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-eli5-16x9.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "compare-docs",
+  "variant": "1x1",
+  "file": "ai-tool/briefsnap-x402-compare-docs-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-compare-docs-1x1.png"
+ },
+ {
+  "service": "briefsnap-x402",
+  "slug": "compare-docs",
+  "variant": "16x9",
+  "file": "ai-tool/briefsnap-x402-compare-docs-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/briefsnap-x402-compare-docs-16x9.png"
+ },
+ {
+  "service": "sentry-forge-x402",
+  "slug": "dispute-pack",
+  "variant": "1x1",
+  "file": "ai-tool/sentry-forge-x402-dispute-pack-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/sentry-forge-x402-dispute-pack-1x1.png"
+ },
+ {
+  "service": "sentry-forge-x402",
+  "slug": "dispute-pack",
+  "variant": "16x9",
+  "file": "ai-tool/sentry-forge-x402-dispute-pack-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/sentry-forge-x402-dispute-pack-16x9.png"
+ },
+ {
+  "service": "power-pack-x402",
+  "slug": "score-email",
+  "variant": "1x1",
+  "file": "ai-tool/power-pack-x402-score-email-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/power-pack-x402-score-email-1x1.png"
+ },
+ {
+  "service": "power-pack-x402",
+  "slug": "score-email",
+  "variant": "16x9",
+  "file": "ai-tool/power-pack-x402-score-email-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/power-pack-x402-score-email-16x9.png"
+ },
+ {
+  "service": "tradingagents-x402",
+  "slug": "analyze-arbitrage",
+  "variant": "1x1",
+  "file": "ai-tool/tradingagents-x402-analyze-arbitrage-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/tradingagents-x402-analyze-arbitrage-1x1.png"
+ },
+ {
+  "service": "tradingagents-x402",
+  "slug": "analyze-arbitrage",
+  "variant": "16x9",
+  "file": "ai-tool/tradingagents-x402-analyze-arbitrage-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/tradingagents-x402-analyze-arbitrage-16x9.png"
+ },
+ {
+  "service": "tradingagents-x402",
+  "slug": "analyze-ticker",
+  "variant": "1x1",
+  "file": "ai-tool/tradingagents-x402-analyze-ticker-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/tradingagents-x402-analyze-ticker-1x1.png"
+ },
+ {
+  "service": "tradingagents-x402",
+  "slug": "analyze-ticker",
+  "variant": "16x9",
+  "file": "ai-tool/tradingagents-x402-analyze-ticker-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/tradingagents-x402-analyze-ticker-16x9.png"
+ },
+ {
+  "service": "vault-pro-x402",
+  "slug": "scaffold-project",
+  "variant": "1x1",
+  "file": "ai-tool/vault-pro-x402-scaffold-project-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/vault-pro-x402-scaffold-project-1x1.png"
+ },
+ {
+  "service": "vault-pro-x402",
+  "slug": "scaffold-project",
+  "variant": "16x9",
+  "file": "ai-tool/vault-pro-x402-scaffold-project-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/vault-pro-x402-scaffold-project-16x9.png"
+ },
+ {
+  "service": "vault-pro-x402",
+  "slug": "scaffold-agent",
+  "variant": "1x1",
+  "file": "ai-tool/vault-pro-x402-scaffold-agent-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/vault-pro-x402-scaffold-agent-1x1.png"
+ },
+ {
+  "service": "vault-pro-x402",
+  "slug": "scaffold-agent",
+  "variant": "16x9",
+  "file": "ai-tool/vault-pro-x402-scaffold-agent-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/vault-pro-x402-scaffold-agent-16x9.png"
+ },
+ {
+  "service": "escrow-x402",
+  "slug": "escrow-create",
+  "variant": "1x1",
+  "file": "ai-tool/escrow-x402-escrow-create-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/escrow-x402-escrow-create-1x1.png"
+ },
+ {
+  "service": "escrow-x402",
+  "slug": "escrow-create",
+  "variant": "16x9",
+  "file": "ai-tool/escrow-x402-escrow-create-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/escrow-x402-escrow-create-16x9.png"
+ },
+ {
+  "service": "nanobanana-x402",
+  "slug": "api-generate-image",
+  "variant": "1x1",
+  "file": "ai-tool/nanobanana-x402-api-generate-image-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nanobanana-x402-api-generate-image-1x1.png"
+ },
+ {
+  "service": "nanobanana-x402",
+  "slug": "api-generate-image",
+  "variant": "16x9",
+  "file": "ai-tool/nanobanana-x402-api-generate-image-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nanobanana-x402-api-generate-image-16x9.png"
+ },
+ {
+  "service": "nanobanana-x402",
+  "slug": "api-edit-image",
+  "variant": "1x1",
+  "file": "ai-tool/nanobanana-x402-api-edit-image-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nanobanana-x402-api-edit-image-1x1.png"
+ },
+ {
+  "service": "nanobanana-x402",
+  "slug": "api-edit-image",
+  "variant": "16x9",
+  "file": "ai-tool/nanobanana-x402-api-edit-image-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nanobanana-x402-api-edit-image-16x9.png"
+ },
+ {
+  "service": "nft-alpha-x402",
+  "slug": "api-nft-signal",
+  "variant": "1x1",
+  "file": "ai-tool/nft-alpha-x402-api-nft-signal-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nft-alpha-x402-api-nft-signal-1x1.png"
+ },
+ {
+  "service": "nft-alpha-x402",
+  "slug": "api-nft-signal",
+  "variant": "16x9",
+  "file": "ai-tool/nft-alpha-x402-api-nft-signal-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nft-alpha-x402-api-nft-signal-16x9.png"
+ },
+ {
+  "service": "nft-alpha-x402",
+  "slug": "api-collection-intel",
+  "variant": "1x1",
+  "file": "ai-tool/nft-alpha-x402-api-collection-intel-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nft-alpha-x402-api-collection-intel-1x1.png"
+ },
+ {
+  "service": "nft-alpha-x402",
+  "slug": "api-collection-intel",
+  "variant": "16x9",
+  "file": "ai-tool/nft-alpha-x402-api-collection-intel-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/nft-alpha-x402-api-collection-intel-16x9.png"
+ },
+ {
+  "service": "raen-mcp-gateway",
+  "slug": "raen-mcp-gateway",
+  "variant": "1x1",
+  "file": "ai-tool/raen-mcp-gateway-raen-mcp-gateway-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/raen-mcp-gateway-raen-mcp-gateway-1x1.png"
+ },
+ {
+  "service": "raen-mcp-gateway",
+  "slug": "raen-mcp-gateway",
+  "variant": "16x9",
+  "file": "ai-tool/raen-mcp-gateway-raen-mcp-gateway-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/raen-mcp-gateway-raen-mcp-gateway-16x9.png"
+ }
+]
