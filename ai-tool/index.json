@@ -306,5 +306,47 @@
   "variant": "16x9",
   "file": "ai-tool/raen-mcp-gateway-raen-mcp-gateway-16x9.png",
   "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/raen-mcp-gateway-raen-mcp-gateway-16x9.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "api-ping",
+  "variant": "1x1",
+  "file": "ai-tool/royal-ruby-x402-api-ping-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-api-ping-1x1.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "api-ping",
+  "variant": "16x9",
+  "file": "ai-tool/royal-ruby-x402-api-ping-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-api-ping-16x9.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "api-validate-json",
+  "variant": "1x1",
+  "file": "ai-tool/royal-ruby-x402-api-validate-json-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-api-validate-json-1x1.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "api-validate-json",
+  "variant": "16x9",
+  "file": "ai-tool/royal-ruby-x402-api-validate-json-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-api-validate-json-16x9.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "api-cold-start-kit",
+  "variant": "1x1",
+  "file": "ai-tool/royal-ruby-x402-api-cold-start-kit-1x1.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-api-cold-start-kit-1x1.png"
+ },
+ {
+  "service": "royal-ruby-x402",
+  "slug": "api-cold-start-kit",
+  "variant": "16x9",
+  "file": "ai-tool/royal-ruby-x402-api-cold-start-kit-16x9.png",
+  "url": "https://bshelby88.github.io/raen-live-badges/ai-tool/royal-ruby-x402-api-cold-start-kit-16x9.png"
  }
 ]
